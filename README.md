@@ -1,27 +1,28 @@
-# Hi there! 👋 I'm Raushan
-## Software Engineer 🧑🏻‍💻
+### Hi, I'm Raushan Kumar
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=code-raushan&label=Profile%20views&color=0e75b6&style=flat" alt="code-raushan" /> </p>
+**Founding Engineer building AI systems, agents, and the backend and infrastructure behind them.**
 
-[![GitHub followers](https://img.shields.io/github/followers/code-raushan?style=social)](https://github.com/code-raushan)
-[![Twitter Follow](https://img.shields.io/twitter/follow/raushanksujal?style=social)](https://twitter.com/raushanksujal)
+I take products from an empty repository to production and scale: the architecture, the code, the infrastructure bill and the on-call.
 
-- 🔭 I’m currently working on building performant and robust applications
-- 💻 Focused on Backend and Infrastructure Engineering
-- 💬 Feel free to reach me out, I'm available for good projects and discussions
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/raushan-k)
-- 🌈 Read my blogs at [rdev](https://rdev.hashnode.dev/)
+- **Portfolio:** [code-raushan.github.io](https://code-raushan.github.io/)
+- **Writing:** [Essays on AI systems and infrastructure](https://code-raushan.github.io/blog/)
+- **Selected work:** [Case studies](https://code-raushan.github.io/work/)
+- **LinkedIn:** [linkedin.com/in/raushan-k](https://www.linkedin.com/in/raushan-k/)
+- **Work GitHub:** [github.com/raushansde](https://github.com/raushansde)
+- **Open source with the team:** [github.com/euron-sde-team](https://github.com/euron-sde-team)
 
-<h3 align="center"> 🤝🏻 Connect with Me </h3>
+#### What I build
 
+- Multi-agent research systems, coding agents and durable AI workflows
+- RAG, model gateways, evals and guardrails
+- Backend services, queues, multi-tenant SaaS and cloud infrastructure
 
-<p align="center">
-<a href="https://www.linkedin.com/in/raushan-k/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Raushan%20Kumar-blue?style=flat-square&logo=linkedin"></a>
-<a href="https://www.twitter.com/raushanksujal"><img alt="Twitter" src="https://img.shields.io/badge/Twitter-raushanksujal-blue?style=flat-square&logo=twitter"></a>
-<a href="mailto:raushankumar279878@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Shoot A Mail-blue?style=flat-square&logo=gmail"></a>
-</p>
+#### Recent writing
 
+- [The only queue is Postgres: rebuilding video transcoding from the ground up](https://code-raushan.github.io/blog/video-transcoding-pipeline/) (15 Nov 2026)
+- [Leave and come back to finished work: the architecture of a durable multi-agent research system](https://code-raushan.github.io/blog/durable-multi-agent-research/) (27 Nov 2026)
+- [What it takes to make a terminal coding agent finish the job](https://code-raushan.github.io/blog/coding-agent-harness/) (6 Dec 2026)
 
-## 📈 GitHub Stats
+#### Stack
 
-![Raushan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=code-raushan&show_icons=true&theme=dark)
+`Python` `TypeScript` `Go` `PostgreSQL` `Redis` `AWS` `Temporal` `vLLM` `Docker` `React`
